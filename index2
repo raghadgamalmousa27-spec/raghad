@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع افلام</title>
+</head>
+<body>
+    <h1> سينما رغد</h1>
+    <p> موقع سينما رغد يقدم لكم افضل انواع الافلام الجديدة والحصرية بجودة عالية اضغط علي اي فيلم للمشاهدة</p>
+
+    <table border="1"> <tr> 
+        <td> <a href="https://www.tiktok.com/@faresreda121/video/7394109950714236161?is_from_webapp=1&sender_device=pc "> tohfa</a>
+            <img src=" c:\Users\ragha\Downloads\images.jpeg">
+        </td>
+        <td><a href="https://www.tiktok.com/@user768425533/video/7454049587867815176?is_from_webapp=1&sender_device=pc "> ثقة</a>
+            <img src=" c:\Users\ragha\Downloads\download (5).jpeg">
+
+        </td> </tr>
+        <tr>    
+        <td> <a href="https://www.tiktok.com/@cristianorfgj/video/7497679116066409734?is_from_webapp=1&sender_device=pc "> الروعة </a>
+            <img src="c:\Users\ragha\Downloads\images (5).jpeg ">
+             
+        </td>
+        <td> 
+            <a href="https://www.tiktok.com/@dracola_almshks/video/7194837113391631622?is_from_webapp=1&sender_device=pc "> العشق</a>
+            <img src="c:\Users\ragha\Downloads\images (3).jpeg ">
+        </td>
+    </tr> 
+<tr>
+    <td> <a href="c:\Users\ragha\Downloads\WhatsApp Video 2025-11-06 at 14.23.39_96ffe3d6.mp4 ">movies</a>
+        <img src="    c:\Users\ragha\Downloads\download (2).jpeg  " alt="">
+        
+    </td>
+    <td><a href=" c:\Users\ragha\Downloads\WhatsApp Video 2025-11-06 at 14.21.32_2a0566f0.mp4" > اغنية جميلة</a> 
+    <img src="c:\Users\ragha\Downloads\download (1).jpeg "> </td></tr>
+    <tr> 
+           
+    <td ><a href="https://www.tiktok.com/@mohamdf03/video/7530321007727480082?is_from_webapp=1&sender_device=pc " >الفرح </a>
+        <img src="c:\Users\ragha\Downloads\download (5).jpeg ">
+
+    </td></tr><tr> 
+    <td> <a href=" https://www.tiktok.com/@o._th_/video/7418529106561748242?is_from_webapp=1&sender_device=pc"> مقولة</a>
+        <img src="c:\Users\ragha\Downloads\images (7).jpeg ">  
+
+
+    </td>
+    
+</tr>
+<tr>
+    <td> <a href="c:\Users\ragha\Downloads\WhatsApp Video 2025-11-06 at 14.23.38_7601a2ab.mp4 "> حقيقة للاسف</a>
+         <img src="c:\Users\ragha\Downloads\download (3).jpeg ">
+    </td>
+    <td> <a href="https://www.tiktok.com/@abohai.vibes/video/7544837366779890966?is_from_webapp=1&sender_device=pc " > فيديو الطبيعية</a> 
+        <img src="c:\Users\ragha\Downloads\download (4).jpeg ">
+    
+    </td>
+</tr> 
+<tr>
+    <td><a href="https://www.tiktok.com/@mohmed.banna/video/7326972890413501702?is_from_webapp=1&sender_device=pc "> الجمال</a>
+        <img src=" c:\Users\ragha\Downloads\images (2).jpeg">
+         
+    </td>
+    <td>
+         <a href=" https://www.tiktok.com/@mireamkasaanrajja/video/7508066203638713608?is_from_webapp=1&sender_device=pc"> الحياة</a>
+        <img src="c:\Users\ragha\Downloads\images (1).jpeg ">
+
+    </td>
+</tr>
+    </table>
+</body>
+</html>
